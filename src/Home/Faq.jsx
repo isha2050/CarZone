@@ -1,0 +1,90 @@
+import React from 'react'
+import '../styles/faq.css'
+import faq from '../images/search.png'
+
+const Faq = () => {
+    return (
+        <div>
+            <section id="faqs" className="faq_wrapper mb-5">
+                <div className="container">
+                    <div className="row">
+                        <div className="col-12 text-center mb-5">
+                            <p className="faq_subtitle">How can I contact support?</p>
+                            <h2 className="faq_title">Frequently asked questions</h2> 
+                        </div>
+                    </div>
+                    <div className="row align-items-center">
+                        <div className="col-sm-12 col-lg-7 mb-5 mb-lg-0">
+                            <div className="accordion accordion-flush" id="accordionExample">
+                                <div className="accordion-item">
+                                    <h2 className="accordion-header" id="headingOne">
+                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                            1. How do I sell my old car on this platform?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" className="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                        <div className="accordion-body">
+Simply register, upload your car details (make, model, year, mileage, photos), and set your price. Buyers can then contact you directly.
+                                                                       </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h2 className="accordion-header" id="headingTwo">
+                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                            2. Do I need to pay to list my car?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" className="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                        <div className="accordion-body">
+Basic listings are usually free. However, premium listings with higher visibility may have a small fee.                                                                              </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h2 className="accordion-header" id="headingThree">
+                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                            3. How do you determine my car’s value?
+                                        </button>
+                                    </h2>
+
+                                    <div id="collapseThree" className="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                        <div className="accordion-body">
+We provide a free car valuation tool that considers brand, age, mileage, condition, and market trends to suggest a fair price.                                               </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h2 className="accordion-header" id="headingFour">
+                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                            4. How long does it take to sell a car?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseFour" className="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                                        <div className="accordion-body">
+It depends on your car’s condition, demand, and pricing. Many cars sell within a few days to weeks.                                            
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h2 className="accordion-header" id="headingFive">
+                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                            5. Can I sell a car that is still under finance/loan?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseFive" className="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+                                        <div className="accordion-body">
+Yes, but the pending loan must be cleared before transferring ownership to the buyer.                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col-sm-12 col-lg-4">
+                            <img decoding="async" src={faq} className="img-fluid hideOnMob" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    )
+}
+
+export default Faq
